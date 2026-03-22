@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { font-family: "DM Sans", sans-serif; color: #111; background: #fff; }
+}
+
+@layer components {
+  .btn-primary { @apply inline-flex items-center gap-2 bg-brand-600 text-white px-6 py-3 rounded-lg font-medium text-sm hover:bg-brand-800 transition-all duration-200; }
+  .btn-ghost { @apply inline-flex items-center gap-2 border border-gray-200 text-gray-700 px-6 py-3 rounded-lg font-medium text-sm hover:bg-gray-50 transition-all duration-200; }
+  .input-field { @apply w-full border border-gray-200 rounded-lg px-4 py-3 text-sm bg-white focus:outline-none focus:border-brand-600 focus:ring-2 focus:ring-brand-50 transition-all duration-150; }
+  .label { @apply block text-xs font-medium text-gray-500 mb-1; }
+  .section-tag { @apply text-xs font-medium tracking-widest uppercase text-gray-400; }
+}
+
+@keyframes fadeUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+.fade-up { animation: fadeUp 0.6s ease forwards; }
+.delay-1 { animation-delay:0.1s; opacity:0; }
+.delay-2 { animation-delay:0.22s; opacity:0; }
+.delay-3 { animation-delay:0.34s; opacity:0; }
+.delay-4 { animation-delay:0.46s; opacity:0; }
